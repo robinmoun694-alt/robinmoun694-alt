@@ -3,7 +3,7 @@
 ![Canva](https://img.shields.io/badge/Canva-Design-00C4CC)
 ![WordPress](https://img.shields.io/badge/WordPress-Learning-21759B)
 ![Google Analytics](https://img.shields.io/badge/Google%20Analytics-Learning-E37400)
-![Shopify](https://img.shields.io/badge/Shopify-Ecommerce-7AB55C)## Hi there 👋
+![Shopify](https://img.shields.io/badge/Shopify-Ecommerce-7AB55C)
 # 👋 Hey there, I'm Robin Moun
 
 ### 🎓 BBA (Hons.) Digital Marketing Student | Chandigarh University
